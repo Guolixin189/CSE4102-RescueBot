@@ -1,0 +1,42 @@
+{
+  "score": 6.0,
+  "max_score": 6.0,
+  "tests": [
+    {
+      "name": "Q4.1 Expectimax uses expected value",
+      "score": 1.5,
+      "max_score": 1.5,
+      "status": "passed",
+      "output": "Expectimax chose the higher expected value instead of the safer worst case."
+    },
+    {
+      "name": "Q4.2 Expectimax is not maximax",
+      "score": 1.25,
+      "max_score": 1.25,
+      "status": "passed",
+      "output": "Expectimax averaged chance outcomes rather than taking the maximum hazard outcome."
+    },
+    {
+      "name": "Q4.3 Expectimax cycles through multiple hazards",
+      "score": 1.25,
+      "max_score": 1.25,
+      "status": "passed",
+      "output": "Expectimax handled two hazard agents in the turn order."
+    },
+    {
+      "name": "Q4.4 Expectimax returns a legal layout action",
+      "score": 1.0,
+      "max_score": 1.0,
+      "status": "passed",
+      "output": "Expectimax returned a legal non-losing action on stochastic_smoke: North."
+    },
+    {
+      "name": "Q4.R Self-reflection for Q4",
+      "score": 1.0,
+      "max_score": 1.0,
+      "status": "passed",
+      "output": "Completed self-reflection in agents.py (126 words)."
+    }
+  ],
+  "stdout_visibility": "visible"
+}
