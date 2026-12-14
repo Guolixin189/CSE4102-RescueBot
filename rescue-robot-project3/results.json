@@ -1,0 +1,151 @@
+{
+  "score": 32.0,
+  "max_score": 32.0,
+  "output": "[PASS] q1 (3/3)\n[PASS] q1.R Self-reflection for Q1 (0.5/0.5)\n[PASS] q2 (0.5/0.5)\n[PASS] q2.R Self-reflection for Q2 (0.5/0.5)\n[PASS] q3 (4/4)\n[PASS] q3.R Self-reflection for Q3 (0.5/0.5)\n[PASS] q4 (2/2)\n[PASS] q4.R Self-reflection for Q4 (0.5/0.5)\n[PASS] q5 (2/2)\n[PASS] q5.R Self-reflection for Q5 (0.5/0.5)\n[PASS] q6 (3/3)\n[PASS] q6.R Self-reflection for Q6 (0.5/0.5)\n[PASS] q7 (1.5/1.5)\n[PASS] q7.R Self-reflection for Q7 (0.5/0.5)\n[PASS] q8 (0.5/0.5)\n[PASS] q8.R Self-reflection for Q8 (0.5/0.5)\n[PASS] q9 (3/3)\n[PASS] q9.R Self-reflection for Q9 (0.5/0.5)\n[PASS] q10 (2.5/2.5)\n[PASS] q10.R Self-reflection for Q10 (0.5/0.5)\n[PASS] q11 (2.5/2.5)\n[PASS] q11.R Self-reflection for Q11 (0.5/0.5)\n[PASS] q12 (1.5/1.5)\n[PASS] q12.R Self-reflection for Q12 (0.5/0.5)",
+  "tests": [
+    {
+      "name": "q1",
+      "score": 3.0,
+      "max_score": 3.0,
+      "output": "passed"
+    },
+    {
+      "name": "q1.R Self-reflection for Q1",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in mission_planning.py (130 words)."
+    },
+    {
+      "name": "q2",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "passed"
+    },
+    {
+      "name": "q2.R Self-reflection for Q2",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in scenario_answers.py (82 words)."
+    },
+    {
+      "name": "q3",
+      "score": 4.0,
+      "max_score": 4.0,
+      "output": "passed"
+    },
+    {
+      "name": "q3.R Self-reflection for Q3",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in scenario_answers.py (85 words)."
+    },
+    {
+      "name": "q4",
+      "score": 2.0,
+      "max_score": 2.0,
+      "output": "passed"
+    },
+    {
+      "name": "q4.R Self-reflection for Q4",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in mission_planning.py (77 words)."
+    },
+    {
+      "name": "q5",
+      "score": 2.0,
+      "max_score": 2.0,
+      "output": "passed"
+    },
+    {
+      "name": "q5.R Self-reflection for Q5",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in mission_planning.py (70 words)."
+    },
+    {
+      "name": "q6",
+      "score": 3.0,
+      "max_score": 3.0,
+      "output": "passed"
+    },
+    {
+      "name": "q6.R Self-reflection for Q6",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in rescue_learning.py (86 words)."
+    },
+    {
+      "name": "q7",
+      "score": 1.5,
+      "max_score": 1.5,
+      "output": "passed"
+    },
+    {
+      "name": "q7.R Self-reflection for Q7",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in rescue_learning.py (67 words)."
+    },
+    {
+      "name": "q8",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "passed"
+    },
+    {
+      "name": "q8.R Self-reflection for Q8",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in scenario_answers.py (88 words)."
+    },
+    {
+      "name": "q9",
+      "score": 3.0,
+      "max_score": 3.0,
+      "output": "passed"
+    },
+    {
+      "name": "q9.R Self-reflection for Q9",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in rescue_learning.py (72 words)."
+    },
+    {
+      "name": "q10",
+      "score": 2.5,
+      "max_score": 2.5,
+      "output": "passed"
+    },
+    {
+      "name": "q10.R Self-reflection for Q10",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in rescue_learning.py (86 words)."
+    },
+    {
+      "name": "q11",
+      "score": 2.5,
+      "max_score": 2.5,
+      "output": "passed"
+    },
+    {
+      "name": "q11.R Self-reflection for Q11",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in mission_planning.py (64 words)."
+    },
+    {
+      "name": "q12",
+      "score": 1.5,
+      "max_score": 1.5,
+      "output": "passed"
+    },
+    {
+      "name": "q12.R Self-reflection for Q12",
+      "score": 0.5,
+      "max_score": 0.5,
+      "output": "Completed self-reflection in scenario_answers.py (131 words)."
+    }
+  ]
+}
