@@ -1,0 +1,224 @@
+{
+  "score": 30.0,
+  "max_score": 30.0,
+  "tests": [
+    {
+      "name": "Q1.1 Stack and Queue frontiers behave correctly",
+      "score": 0.75,
+      "max_score": 0.75,
+      "status": "passed",
+      "output": "StackFrontier is LIFO and QueueFrontier is FIFO."
+    },
+    {
+      "name": "Q1.2 PriorityFrontier uses lowest priority first",
+      "score": 0.75,
+      "max_score": 0.75,
+      "status": "passed",
+      "output": "PriorityFrontier popped the lowest-priority state."
+    },
+    {
+      "name": "Q1.3 graph_search works with cost priority",
+      "score": 1,
+      "max_score": 1,
+      "status": "passed",
+      "output": "graph_search selected the lower-cost route in a toy graph."
+    },
+    {
+      "name": "Q1.4 graph_search handles dominated battery states",
+      "score": 1,
+      "max_score": 1,
+      "status": "passed",
+      "output": "graph_search ignored dominated lower-battery states."
+    },
+    {
+      "name": "Q1.R Self-reflection for Q1",
+      "score": 0.5,
+      "max_score": 0.5,
+      "status": "passed",
+      "output": "Completed self-reflection in planner.py (82 words)."
+    },
+    {
+      "name": "Q2.1 BFS finds shortest plan on tiny_rescue",
+      "score": 1.75,
+      "max_score": 1.75,
+      "status": "passed",
+      "output": "BFS returned the expected shortest-step plan: ['E', 'E', 'E', 'E']"
+    },
+    {
+      "name": "Q2.2 DFS returns a valid survivor-reaching plan",
+      "score": 1.75,
+      "max_score": 1.75,
+      "status": "passed",
+      "output": "DFS reached the target survivor with plan length 4."
+    },
+    {
+      "name": "Q2.R Self-reflection for Q2",
+      "score": 0.5,
+      "max_score": 0.5,
+      "status": "passed",
+      "output": "Completed self-reflection in planner.py (78 words)."
+    },
+    {
+      "name": "Q3.1 UCS chooses lower-cost route on rubble_corridor",
+      "score": 1.75,
+      "max_score": 1.75,
+      "status": "passed",
+      "output": "UCS reached the survivor on rubble_corridor with optimal cost 8."
+    },
+    {
+      "name": "Q3.2 UCS uses charger route on battery_challenge",
+      "score": 1.75,
+      "max_score": 1.75,
+      "status": "passed",
+      "output": "UCS used the lower charger route on battery_challenge with cost 30 and battery 60."
+    },
+    {
+      "name": "Q3.R Self-reflection for Q3",
+      "score": 0.5,
+      "max_score": 0.5,
+      "status": "passed",
+      "output": "Completed self-reflection in planner.py (77 words)."
+    },
+    {
+      "name": "Q4.1 A* reaches the survivor on fire_escape",
+      "score": 1.75,
+      "max_score": 1.75,
+      "status": "passed",
+      "output": "A* reached the target on fire_escape with cost 13."
+    },
+    {
+      "name": "Q4.2 A* matches UCS optimal cost",
+      "score": 1.75,
+      "max_score": 1.75,
+      "status": "passed",
+      "output": "A* matched UCS optimal cost 13."
+    },
+    {
+      "name": "Q4.R Self-reflection for Q4",
+      "score": 0.5,
+      "max_score": 0.5,
+      "status": "passed",
+      "output": "Completed self-reflection in planner.py (59 words)."
+    },
+    {
+      "name": "Q5.1 Inspection objective reaches all beacons",
+      "score": 1.5,
+      "max_score": 1.5,
+      "status": "passed",
+      "output": "Inspection objective completed all beacons with cost 24."
+    },
+    {
+      "name": "Q5.2 Inspection state tracks remaining labels",
+      "score": 1,
+      "max_score": 1,
+      "status": "passed",
+      "output": "Inspection state removed all completed beacon labels."
+    },
+    {
+      "name": "Q5.3 Inspection route cost is reasonable",
+      "score": 1,
+      "max_score": 1,
+      "status": "passed",
+      "output": "Inspection route cost 24 is within the expected bound."
+    },
+    {
+      "name": "Q5.R Self-reflection for Q5",
+      "score": 0.5,
+      "max_score": 0.5,
+      "status": "passed",
+      "output": "Completed self-reflection in objectives.py (74 words)."
+    },
+    {
+      "name": "Q6.1 Inspection heuristic is consistent",
+      "score": 0.75,
+      "max_score": 0.75,
+      "status": "passed",
+      "output": "Inspection heuristic start value 16.0; checked consistency over 16468 states and 51348 transitions."
+    },
+    {
+      "name": "Q6.2 Rescue-all heuristic is consistent",
+      "score": 0.75,
+      "max_score": 0.75,
+      "status": "passed",
+      "output": "Rescue-all heuristic start value 11.0; optimal cost sanity bound 15; checked 3 direct goal states, 21426 reachable states, and 62820 transitions."
+    },
+    {
+      "name": "Q6.3 Rescue-all heuristic beats UCS expansions",
+      "score": 1,
+      "max_score": 1,
+      "status": "passed",
+      "output": "Expanded 148 nodes versus zero heuristic 570; cost 55."
+    },
+    {
+      "name": "Q6.4 Rescue-all heuristic earns strong expansion score",
+      "score": 1,
+      "max_score": 1,
+      "status": "passed",
+      "output": "Strong tier reached: expanded 148 nodes versus zero heuristic 570; cost 55."
+    },
+    {
+      "name": "Q6.R Self-reflection for Q6",
+      "score": 0.5,
+      "max_score": 0.5,
+      "status": "passed",
+      "output": "Completed self-reflection in heuristics.py (68 words)."
+    },
+    {
+      "name": "Q7.1 Greedy planner rescues all survivors",
+      "score": 0.75,
+      "max_score": 0.75,
+      "status": "passed",
+      "output": "Greedy planner rescued all survivors with cost 15."
+    },
+    {
+      "name": "Q7.2 Greedy planner returns a feasible budgeted plan",
+      "score": 0.75,
+      "max_score": 0.75,
+      "status": "passed",
+      "output": "Greedy planner finished with battery 75 and cost 15."
+    },
+    {
+      "name": "Q7.R Self-reflection for Q7",
+      "score": 0.5,
+      "max_score": 0.5,
+      "status": "passed",
+      "output": "Completed self-reflection in objectives.py (110 words)."
+    },
+    {
+      "name": "Q8.1 Annealing planner rescues all survivors",
+      "score": 0.75,
+      "max_score": 0.75,
+      "status": "passed",
+      "output": "Annealing planner rescued all survivors with cost 38."
+    },
+    {
+      "name": "Q8.2 Annealing planner is deterministic with a seed",
+      "score": 0.75,
+      "max_score": 0.75,
+      "status": "passed",
+      "output": "Annealing planner is deterministic for seed=7."
+    },
+    {
+      "name": "Q8.3 Annealing improves over greedy baseline",
+      "score": 1,
+      "max_score": 1,
+      "status": "passed",
+      "output": "Annealing improved over greedy baseline with cost 38."
+    },
+    {
+      "name": "Q8.4 Annealing reaches strong optimization target",
+      "score": 1,
+      "max_score": 1,
+      "status": "passed",
+      "output": "Annealing reached the strong optimization target with cost 38."
+    },
+    {
+      "name": "Q8.R Self-reflection for Q8",
+      "score": 0.5,
+      "max_score": 0.5,
+      "status": "passed",
+      "output": "Completed self-reflection in planner.py (89 words)."
+    }
+  ],
+  "stdout_visibility": "visible"
+}
